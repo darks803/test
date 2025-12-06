@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.idea/
+src/data/access_token.json
+src/data/client_id.txt
+src/data/client_secret.txt
+output/
+*.log

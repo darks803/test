@@ -1,0 +1,1 @@
+MSH|^~\&|OpenEMR|LUDDY|PrimaryCareEHR|PrimaryCare|20251123144842||ADT^A01^ADT_A01|MSG00001|P|2.5PID|1|9d035909-a26e-4271-ab8f-e57ca59d2286|9d035909-a26e-4271-ab8f-e57ca59d2286||Kuvalis^James||19620101|MPV1|1|O||||||||||||||||||||||||||||||||||||||||||20251123144842DG1|1||D64.9^Anemia, unspecified^I10|Anemia, unspecified|20251123144842|F

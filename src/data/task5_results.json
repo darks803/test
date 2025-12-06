@@ -1,0 +1,7 @@
+{
+  "patient_id": "9d035909-a26e-4271-ab8f-e57ca59d2286",
+  "snomed_code": "271737000",
+  "icd10_code": "D64.9",
+  "icd10_display": "Anemia, unspecified",
+  "hl7_file": "/Users/sumantratiwari/PycharmProjects/his project test/src/data/adt_message.txt"
+}
