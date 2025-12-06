@@ -1,0 +1,22 @@
+title: Healthcare ETL Pipeline Project
+description: FHIR-based ETL pipeline for healthcare data interoperability
+theme: jekyll-theme-cayman
+
+url: "https://sumanttiwari732.github.io"
+baseurl: "/his_test_project"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-relative-links
+
+include:
+  - README.md
+  - index.md
+  - pipeline.md
+  - insights.md
+  - team.md
+  - presentation.md
